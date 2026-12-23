@@ -1,0 +1,6 @@
+{
+  "name": "Shonelanga Auto Repair",
+  "description": "Mechanical repairs, brake repairs, suspension repairs and engine servicing in Empangeni and Richards Bay. Contact Shaun on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

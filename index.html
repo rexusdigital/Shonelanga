@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shonelanga Auto Repair | Mechanic in Empangeni &amp; Richards Bay</title>
+    <meta
+      name="description"
+      content="Mechanical repairs, brake repairs, suspension repairs and engine servicing in Empangeni and Richards Bay. Contact Shaun on WhatsApp."
+    />
+    <meta name="theme-color" content="#101114" />
+
+    <!-- Open Graph / Social Sharing (set VITE_SITE_URL at build time for absolute URLs, canonical & og:url) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_ZA" />
+    <meta property="og:site_name" content="Shonelanga Auto Repair" />
+    <meta property="og:title" content="Shonelanga Auto Repair | Mechanic in Empangeni &amp; Richards Bay" />
+    <meta
+      property="og:description"
+      content="Mechanical repairs, brake repairs, suspension repairs and engine servicing in Empangeni and Richards Bay. Contact Shaun on WhatsApp."
+    />
+    <meta property="og:image" content="/images/shonelanga-social.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Shonelanga Auto Repair — Your local mechanic in Empangeni and Richards Bay. WhatsApp 078 925 0125."
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Shonelanga Auto Repair | Mechanic in Empangeni &amp; Richards Bay" />
+    <meta
+      name="twitter:description"
+      content="Mechanical repairs, brake repairs, suspension repairs and engine servicing in Empangeni and Richards Bay. Contact Shaun on WhatsApp."
+    />
+    <meta name="twitter:image" content="/images/shonelanga-social.jpg" />
+
+    <!-- Official Brand Icons & Manifest -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/brand/favicon-64.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Prioritise Hero Image -->
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/images/hero-workshop.webp"
+      imagesrcset="/images/hero-workshop-sm.webp 900w, /images/hero-workshop.webp 1376w"
+      imagesizes="100vw"
+    />
+
+    <!-- Typography: Barlow Condensed (Display) + Inter (Body & UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data: AutoRepair (verified business facts only) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutoRepair",
+        "name": "Shonelanga Auto Repair",
+        "slogan": "Your local mechanic.",
+        "description": "Mechanical repairs, brake repairs, suspension repairs and engine servicing for vehicle owners in Empangeni and Richards Bay, KwaZulu-Natal, South Africa.",
+        "telephone": "+27789250125",
+        "image": "/images/shonelanga-social.jpg",
+        "logo": "/brand/shonelanga-logo-header.png",
+        "founder": {
+          "@type": "Person",
+          "name": "Shaun Marais"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Empangeni",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "KwaZulu-Natal"
+            }
+          },
+          {
+            "@type": "City",
+            "name": "Richards Bay",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "KwaZulu-Natal"
+            }
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Automotive Repair Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Mechanical repairs"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Brake repairs"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Suspension repairs"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Engine servicing"
+              }
+            }
+          ]
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#101114] text-white antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
